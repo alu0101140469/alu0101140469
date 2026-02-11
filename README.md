@@ -1,4 +1,4 @@
-## Hi there 👋
+## Soy un estudiante del grado en Ingeniería Informática de la ULL.
 
 <!--
 **alu0101140469/alu0101140469** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
